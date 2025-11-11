@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wishlist - Veloura</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">Veloura</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="wishlist.html">Wishlist</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="wishlist">
+    <h2 class="section-title">Your Wishlist</h2>
+    <div id="wishlist-container" class="wishlist-container"></div>
+  </section>
+
+  <footer>
+    <p>© 2025 Veloura. All Rights Reserved.</p>
+  </footer>
+
+  <script src="wishlist.js"></script>
+
+  <script>
+  window.addEventListener("scroll", function() {
+    const header = document.querySelector("header");
+    header.classList.toggle("scrolled", window.scrollY > 50);
+  });
+</script>
+
+
+</body>
+</html>
+
+
+

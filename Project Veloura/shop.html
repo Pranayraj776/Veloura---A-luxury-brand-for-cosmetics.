@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop - Veloura</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <!-- Header (same as homepage) -->
+  <header>
+    <div class="logo">Veloura</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="icons">
+      <a href="#" class="wishlist">♡</a>
+      <a href="#" class="cart">🛍️</a>
+    </div>
+  </header>
+
+  <!-- Shop Section -->
+  <section class="shop">
+    <h2 class="section-title">Shop Our Luxury Collection</h2>
+    <div class="product-grid" id="product-list">
+      <!-- Products will load dynamically via JavaScript -->
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Veloura. All Rights Reserved.</p>
+  </footer>
+
+  <script src="shop.js"></script>
+
+  <script>
+  window.addEventListener("scroll", function() {
+    const header = document.querySelector("header");
+    header.classList.toggle("scrolled", window.scrollY > 50);
+  });
+</script>
+
+
+</body>
+</html>
+
+
+
